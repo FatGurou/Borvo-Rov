@@ -518,6 +518,70 @@ body.calm .quake{animation:none}
 #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 #printFrame{position:fixed;width:0;height:0;border:0;left:-9999px}
 
+/* ---------- v13: sacred flame, a pillar of golden fire ---------- */
+#ovEmber{background:radial-gradient(ellipse 120% 60% at 50% 110%,rgba(255,170,40,.85),rgba(160,60,10,.55) 45%,rgba(10,4,2,.88) 100%)}
+#ovEmber.go{animation:ember 3.8s ease-in-out forwards}
+@keyframes ember{0%{opacity:0}12%{opacity:.9}30%{opacity:1}75%{opacity:.8}100%{opacity:0}}
+#pillar{position:fixed;left:50%;bottom:0;width:60vw;max-width:420px;height:100vh;transform:translateX(-50%) scaleY(0);transform-origin:50% 100%;z-index:61;pointer-events:none;opacity:0;filter:blur(3px);
+  background:radial-gradient(ellipse 34% 100% at 50% 100%,#fff 0,rgba(255,244,190,.97) 22%,rgba(255,196,70,.85) 46%,rgba(235,115,20,.45) 72%,transparent 100%);
+  -webkit-mask-image:linear-gradient(to top,#000 50%,transparent);mask-image:linear-gradient(to top,#000 50%,transparent)}
+#pillar.go{animation:pillar 3.2s cubic-bezier(.2,.8,.3,1) forwards}
+@keyframes pillar{0%,22%{opacity:0;transform:translateX(-50%) scaleY(0) scaleX(.4)}27%{opacity:1;transform:translateX(-50%) scaleY(1.08) scaleX(1.15)}33%{transform:translateX(-50%) scaleY(.95) scaleX(.94)}39%{transform:translateX(-50%) scaleY(1.03) scaleX(1.06)}46%{transform:translateX(-50%) scaleY(.97) scaleX(.96)}54%{transform:translateX(-50%) scaleY(1.04) scaleX(1.04)}62%{transform:translateX(-50%) scaleY(.96) scaleX(.98)}72%{opacity:.85;transform:translateX(-50%) scaleY(.9) scaleX(.9)}100%{opacity:0;transform:translateX(-50%) scaleY(.25) scaleX(.5)}}
+#ovFlash{background:radial-gradient(ellipse at 50% 80%,#fffbe8,rgba(255,220,130,.9) 40%,rgba(255,160,40,.4) 75%,transparent)}
+#ovFlash.go{animation:white .8s ease-out}
+.heat{animation:heat 1.6s ease-in-out}
+@keyframes heat{0%,100%{transform:none}20%{transform:skewX(.7deg) scaleY(1.004)}40%{transform:skewX(-.9deg)}60%{transform:skewX(.5deg) scaleY(.997)}80%{transform:skewX(-.3deg)}}
+body.calm .heat{animation:none}
+/* ---------- v13: moonbeam, a pale beam from the sky ---------- */
+#ovNight{background:radial-gradient(ellipse at 50% 30%,rgba(20,30,60,.82),rgba(3,6,18,.96) 75%)}
+#ovNight.go{animation:night 3.8s ease-in-out forwards}
+@keyframes night{0%{opacity:0}12%{opacity:1}82%{opacity:1}100%{opacity:0}}
+#moonBeam{position:fixed;left:50%;top:0;height:100vh;width:180vmax;margin-left:-90vmax;z-index:61;pointer-events:none;opacity:0;transform-origin:50% 0;transform:scaleX(.002) scaleY(0);
+  background:linear-gradient(90deg,transparent 0,rgba(170,200,255,.25) 28%,rgba(225,238,255,.88) 43%,#fff 50%,rgba(225,238,255,.88) 57%,rgba(170,200,255,.25) 72%,transparent 100%)}
+#moonBeam.go{animation:mbeam 3.8s cubic-bezier(.5,0,.3,1) forwards}
+@keyframes mbeam{0%,12%{opacity:0;transform:scaleX(.002) scaleY(0)}17%{opacity:1;transform:scaleX(.002) scaleY(1)}20%{opacity:.35}22%{opacity:1}25%{opacity:.5}28%{opacity:1;transform:scaleX(.003) scaleY(1)}31%{transform:scaleX(.006) scaleY(1)}45%{transform:scaleX(1) scaleY(1)}70%{opacity:1;transform:scaleX(1.06) scaleY(1)}88%{opacity:.8;transform:scaleX(.01) scaleY(1)}100%{opacity:0;transform:scaleX(.002) scaleY(1)}}
+#moonBase{position:fixed;left:50%;bottom:3vh;width:90vw;height:70px;margin-left:-45vw;border-radius:50%;z-index:62;pointer-events:none;opacity:0;filter:blur(4px);
+  background:radial-gradient(ellipse,rgba(255,255,255,.95),rgba(190,215,255,.5) 45%,transparent 70%)}
+#moonBase.go{animation:mbase 3.8s ease-out forwards}
+@keyframes mbase{0%,30%{opacity:0;transform:scale(.2)}42%{opacity:1;transform:scale(1.2)}55%{transform:scale(.95)}70%{opacity:.9;transform:scale(1.15)}100%{opacity:0;transform:scale(.4)}}
+#ovMoonW{background:rgba(236,244,255,1)}
+#ovMoonW.go{animation:moonw 3.8s ease-in-out forwards}
+@keyframes moonw{0%,40%{opacity:0}47%{opacity:.8}58%{opacity:.45}70%{opacity:.6}90%,100%{opacity:0}}
+/* spell damage words */
+#spellTxt{position:fixed;left:0;right:0;top:calc(52vh - 40px);text-align:center;z-index:64;pointer-events:none;opacity:0;font-family:var(--display);font-size:66px;line-height:1}
+#spellTxt small{display:block;font-family:var(--gothic);font-size:20px;letter-spacing:.16em;margin-top:6px;-webkit-text-stroke:0}
+#spellTxt.fire{color:#fff6d6;-webkit-text-stroke:1.5px #7a3a06;text-shadow:0 0 10px #ffe9a0,0 0 30px rgba(255,160,40,1),0 0 70px rgba(255,90,10,.8)}
+#spellTxt.fire small{color:#ffe7b0;text-shadow:0 0 8px #000,0 0 16px rgba(255,120,20,.9)}
+#spellTxt.moon{color:#fff;-webkit-text-stroke:1.5px #2c4a78;text-shadow:0 0 10px #fff,0 0 30px rgba(170,210,255,1),0 0 70px rgba(120,170,255,.8)}
+#spellTxt.moon small{color:#1d3358;text-shadow:0 0 10px #fff}
+#spellTxt.go{animation:sTxt var(--d,3.2s) ease-out forwards}
+@keyframes sTxt{0%,30%{opacity:0;transform:scale(2.4)}38%{opacity:1;transform:scale(.94)}44%{transform:scale(1)}84%{opacity:1}100%{opacity:0;transform:translateY(-20px)}}
+
+/* ---------- v13: portrait, guild benefits, companion card ---------- */
+.portrait{width:44px;height:44px;padding:2px;flex:none;border:none;border-radius:50%;clip-path:none;min-height:0;
+  background:linear-gradient(160deg,#f0cf78,#7a5a1b 55%,#e2bd62);box-shadow:0 0 10px rgba(226,189,98,.45),0 2px 4px #000}
+.portrait img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #120d07;background:#2a0c13}
+.pbig{display:block;width:180px;height:180px;margin:4px auto 12px;border-radius:50%;object-fit:cover;border:4px solid #8a6420;box-shadow:0 0 0 2px #e2bd62,0 6px 20px rgba(0,0,0,.4)}
+.ally{display:flex;flex-direction:column;gap:5px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.gben{display:flex;flex-direction:column;gap:3px;font:400 13.5px/1.4 var(--read);color:#bfb196}
+.gben div{padding-left:10px;border-left:2px solid rgba(180,138,50,.3)}
+.gben b{color:var(--gold);font-weight:600}
+.gben .cur{border-left-color:var(--gold2);color:#efe3c6}
+.gben .cur b{color:var(--gold2)}
+.gben .none{border:none;padding:0;color:var(--muted);font-style:italic}
+.pet{display:flex;flex-direction:column;gap:9px}
+.petName input{font-family:var(--display);font-size:32px;color:var(--gold2);background:none;border:none;padding:0;text-shadow:0 2px 0 #000}
+.petHp{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.petHp .hp{font-family:var(--display);font-size:36px;color:var(--gold3);line-height:1;text-shadow:0 2px 0 #000}
+.petHp .hp small{font-size:18px;color:var(--gold)}
+.petHp input{width:74px;text-align:center;flex:none}
+.petAb{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.petAb div{display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 2px;border:1px solid rgba(180,138,50,.35);background:rgba(0,0,0,.3)}
+.petAb span{font-family:var(--gothic);font-size:12px;color:var(--gold)}
+.petAb b{font:700 17px var(--read);color:var(--gold2)}
+.petAb input{text-align:center;padding:2px;font-size:14px}
+@media (max-width:420px){.petAb{grid-template-columns:repeat(3,1fr)}}
+
 /* ---------- Netri ---------- */
 #netri{position:fixed;left:0;top:0;width:44px;height:38px;z-index:50;transform:translate(-200px,-200px);transform-origin:50% 100%;cursor:pointer;will-change:transform;filter:drop-shadow(0 3px 3px rgba(0,0,0,.7))}
 #netri svg{width:100%;height:100%;overflow:visible;display:block}
@@ -549,7 +613,7 @@ body.intro #netriSkip{opacity:.85}
 body.calm .bg .glass,body.calm .bg .candle,body.calm .brand,body.calm .ph::after,body.calm .bigHp::after,body.calm .gem,body.calm .rune,body.calm .auraWrap::before{animation:none}
 body.calm .shake,body.calm .slam{animation:none}
 @media (prefers-reduced-motion:reduce){.bg .glass,.bg .candle,.brand,.ph::after,.bigHp::after,.gem,.rune,.auraWrap::before{animation:none}}
-@media (max-width:420px){.amt{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.brand{font-size:26px}}
+@media (max-width:420px){.amt{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.brand{font-size:26px}.portrait{width:40px;height:40px}.r1{gap:8px}}
 </style>
 </head>
 <body>
@@ -560,6 +624,7 @@ body.calm .shake,body.calm .slam{animation:none}
   <header class="top"><div class="top-in">
     <div class="r1">
       <button class="menuBtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+      <button class="portrait" id="portrait" aria-label="Rov's portrait (tap to change)"><img id="portraitImg" src="icon-512.png" alt=""></button>
       <div class="brand" id="brand">Borvo Rov</div>
       <div class="acShield" title="Armour Class">
         <svg viewBox="0 0 44 50" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0cf78"/><stop offset=".5" stop-color="#7a5a1b"/><stop offset="1" stop-color="#e2bd62"/></linearGradient></defs>
@@ -592,6 +657,7 @@ body.calm .shake,body.calm .slam{animation:none}
     <div class="st8"><span id="saveState">Loading…</span><br>Last backup: <b id="lastBk">never</b></div>
   </div></div>
   <input id="importFile" type="file" accept=".json,application/json" hidden>
+  <input id="portraitFile" type="file" accept="image/*" hidden>
 
   <main class="wrap" id="app"></main>
 </div>
@@ -601,6 +667,8 @@ body.calm .shake,body.calm .slam{animation:none}
 <div class="ov" id="ovDawn"></div><div id="sun"></div>
 <div id="goldGlow"></div><div id="amara"><img src="amara.jpg" alt=""><div class="credit">art © Ephellem</div></div>
 <div class="ov" id="ovDark"></div><div id="beam"></div><div id="beamX"></div><div id="lances"></div><div class="ring" id="ring1"></div><div class="ring" id="ring2"></div><div class="ring" id="ring3"></div><div id="dmgTxt"></div>
+<div class="ov" id="ovEmber"></div><div id="pillar"></div><div class="ov" id="ovFlash"></div>
+<div class="ov" id="ovNight"></div><div id="moonBeam"></div><div class="ov" id="ovMoonW"></div><div id="moonBase"></div><div id="spellTxt"></div>
 <div class="ov" id="layGlow"></div><div class="ov" id="wrathTint"></div><svg id="vines" aria-hidden="true"></svg>
 <div class="ov" id="shadows"></div>
 <svg id="sigil" viewBox="0 0 240 240" aria-hidden="true"><defs><radialGradient id="rg1"><stop offset="0" stop-color="#fff1c2"/><stop offset=".7" stop-color="#e2bd62"/><stop offset="1" stop-color="#8a6420"/></radialGradient><radialGradient id="rg2"><stop offset="0" stop-color="#fffbe6"/><stop offset="1" stop-color="#f0cf78"/></radialGradient></defs>
@@ -707,6 +775,13 @@ const DEFAULT = {
   look:{gender:"Male",age:"35",height:"180 cm",weight:"79 kg",eyes:"Brown",skin:"White",hair:"Short"},
   allies:[{name:"The Blue Oath",rank:"−1"},{name:"Hell Flayers",rank:"1"},{name:"Twilight Owls",rank:"2"},{name:"Gilded Compass",rank:"5"},{name:"Iron Circle",rank:"3"}],
   companions:"Netri — his canary\nKooklos — the ship's monkey, vegetable cutter\nScolera — his ghost wife, bound to his ring",
+  pet:{name:"Netri",type:"Tiny beast (canary), unaligned",ac:"11",hpCur:1,hpMax:1,hpDice:"1d4 − 4",speed:"10 ft., fly 30 ft.",
+    abil:{str:1,dex:13,con:3,int:1,wis:10,cha:5},prof:"+2",senses:"Passive Perception 10",langs:"—",cr:"0 (0 XP)",
+    traits:[
+      {name:"Beautiful Song",text:"Action: she sings a beautiful song out to 30 ft. A creature that hears it must succeed on a DC 10 Wisdom save or be charmed by her until the end of her next turn."},
+      {name:"Sensitivity to Toxins",text:"Disadvantage on Constitution saves against poison. She usually has to start saving against airborne toxins 1 to 10 minutes before larger creatures do."}
+    ]},
+  portrait:"",
   notes:"",
   conds:[], conc:"", treats:{max:3,left:3}, log:[],
   bondPts:["Elas","Firebrand","Frostheart","Corvidae","Haruni","Sol","Wraith","Blink","Nabzif"].map(n=>({name:n,points:0,perks:"",used:{}})),
@@ -721,6 +796,27 @@ const DEFAULT = {
     {at:1000,name:"???",desc:"A mystery perk, revealed at 1000 bond points.",mystery:true}
   ]
 };
+
+// v13: guild ranks from "The Guilds of Azur" (rank 1 to 5)
+const GUILDS={
+  blueoath:[["Guppy","Mariner's equipment to help traverse the high seas."],["Apprentice","Room and board on a docked guild boat."],["Line Caster","Tier 1 sea charts."],["Explorer","Mariner's equipment to help descend into the depths."],["Seafarer","Higher-ranked sea charts."]],
+  hellflayers:[["Initiate","Access to the Hellflayers guild halls around Azur."],["Comrade","May learn the Dual Wielder feat or the Shield Master feat."],["Proven","Access to the Hellflayers battlegrounds at certain guild halls."],["Flayer","Higher bounty contracts."],["Hellwalker","Extraplanar contracts and a custom suit of full plate."]],
+  twilightowls:[["Owl","A fence at every Twilight Owl location."],["Breakout Bird","One get-out-of-jail-free card."],["True Seer","May apply for a mimic detection licence."],["Obfuscator","The Owls interfere with the law's attempts to catch you (misinformation, torn-down posters, rumours of your death)."],["Minter","Can be taught to print fake currency."]],
+  gildedcompass:[["Initiate","Small tools and items to help track magic."],["Lightfoot","Room and board at your local guild house."],["Hunter","Given a Golden Compass, which always points to the guildhall."],["Gilded","Insurance that covers breakage of some weapons and armour."],["Head Hunter","Access to paid contracts."]],
+  ironcircle:[["Smithy","Room and board at Iron Circle guildhalls, and free material components."],["Bronze Worker","Discount when buying metal weapons and armour."],["Iron Worker","Can buy the highest quality materials."],["Forger","Access to the Iron Circle's ancient forge and the materials inside."],["Mastercrafter","A master's teaching to craft new designs."]],
+  rawhiders:[["Leatherman","Room and board at Rawhiders guildhalls, and free material components."],["Leather Worker","Discount when buying leather weapons and armour."],["Hiderman","Can buy the highest quality materials."],["Hide Hunter","Can be sent to hunt the best monster hides."],["Mastercrafter","A master's teaching to craft new designs."]],
+  emeraldhosts:[["Hedge Mage","Access to the Host's forest guild halls."],["Apprentice","Tier 1 spells."],["Seeder","Tree Stride when at a guild hall."],["Forest Mage","Can communicate simple ideas to small animals and plants."],["Dweller","The restorative power of nature while in its presence."]],
+  bandofintellect:[["Apprentice","Access to the Band's guildhalls."],["Novice","Tier 1 magic spells."],["Acolyte","An index of the spells the Band keeps across all its guildhalls."],["Adeptus","The Find Familiar spell and its components."],["Magus","Taught to create an indestructible tome."]],
+  formtoformlessness:[["Scribe","Simple artist's tools: brush, quill, palette knife and other materials."],["Artist","Taught by a guild scholar to create valuable art."],["Conceptualist","Can give someone an artistic persona with street credibility."],["Entrepreneur","Guild backing to organise an event in any school of art."],["Auteur","Can create artwork a wandering spirit can inhabit."]],
+  poisonsthorn:[["Apprentice","Materials to perform ceremonies."],["Anti-toxer","Material components to help remove disease or plague."],["Healer","Tier 1 healing spells."],["Cleanser","Proficiency in identifying poisoners."],["Nightingale","Discounted material components for resurrection spells."]],
+  jackals:[["Toothless","Gear to cross harsh mountains and polar regions."],["Pup","Room and board at any Jackals encampment."],["Ice Walker","Druidic knowledge to aid in hunting."],["Frigid Explorer","Higher-paid contracts."],["Frost Fang","A polar wolf or cat companion."]]
+};
+function guildOf(name){const k=String(name||"").toLowerCase().replace(/^the\s+/,"").replace(/[^a-z]/g,"");if(!k)return null;
+  return GUILDS[k]||GUILDS[k+"s"]||GUILDS[k.replace(/s$/,"")]||null}
+function guildRank(r){const n=parseInt(String(r??"").replace(/[−–]/g,"-"));return isNaN(n)?null:n}
+function guildBen(a){const g=guildOf(a.name),r=guildRank(a.rank);if(!g||r==null)return "";
+  if(r<1)return `<div class="gben"><div class="none">${r<0?"Below the first rank (bad standing)":"No rank yet"}: no benefits.</div></div>`;
+  const n=Math.min(5,r);return `<div class="gben">${g.slice(0,n).map(([t,b],i)=>`<div class="${i===n-1?"cur":""}"><b>${i+1} · ${esc(t)}.</b> ${esc(b)}</div>`).join("")}</div>`}
 
 const SPELL_OLD = {"Sacred Flame": "1 action · 60 ft · instant · V, S\nA flame of radiance falls on a creature you can see. It makes a Dexterity save (cover doesn't help) or takes 2d8 radiant damage at Rov's level (1d8 at levels 1–4, 3d8 from 11, 4d8 from 17).", "Spare the Dying": "1 action · touch · instant · V, S\nA living creature at 0 HP becomes stable. Does nothing to undead or constructs.", "Druidcraft": "1 action · 30 ft · instant · V, S\nSmall nature magic: predict the weather for the next 24 hours, make a flower bloom or a seed pod open, create a harmless sensory effect (falling leaves, a breeze, an animal sound, a faint smell), or light or put out a candle, torch or small campfire.", "Bless": "1 action · 30 ft · concentration, up to 1 minute · V, S, M (holy water)\nUp to three creatures add 1d4 to their attack rolls and saving throws while it lasts. One more creature for each slot level above 1st.", "Ceremony": "1 hour (ritual) · touch · instant · V, S, M (25 gp of powdered silver, used up)\nPerform one rite: Atonement (DC 20 Insight to restore a willing creature's alignment), Bless Water (a vial becomes holy water), Coming of Age (+1d4 to one ability check within 24 hours), Dedication (+1d4 to saves for 24 hours), Funeral Rite (a corpse can't become undead for 7 days), or Wedding (the couple gain +2 AC while within 30 ft of each other for 7 days).", "Command": "1 action · 60 ft · 1 round · V\nSpeak a one-word command. The target makes a Wisdom save or follows it on its next turn — e.g. approach, drop, flee, grovel, halt. No effect on undead, on creatures that don't understand you, or if the order is directly harmful to it. One more creature for each slot level above 1st.", "Compelled Duel": "1 bonus action · 30 ft · concentration, up to 1 minute · V\nA creature makes a Wisdom save or is drawn to fight you: it has disadvantage on attacks against anyone but you, and must save again to move more than 30 ft away from you. Ends if you attack someone else, cast a spell on another enemy, an ally harms the target, or you end your turn more than 30 ft from it.", "Cure Wounds": "1 action · touch · instant · V, S\nA creature regains 1d8 + your spellcasting modifier HP (1d8 for Rov at Charisma +0). +1d8 for each slot level above 1st. No effect on undead or constructs.", "Detect Evil and Good": "1 action · self · concentration, up to 10 minutes · V, S\nYou know whether an aberration, celestial, elemental, fey, fiend or undead is within 30 ft and where it is, and sense consecrated or desecrated places. Blocked by 1 ft of stone, 1 inch of metal, thin lead, or 3 ft of wood or earth.", "Detect Magic": "1 action (ritual) · self · concentration, up to 10 minutes · V, S\nYou sense magic within 30 ft. Use an action to see the faint aura around a magical creature or object and learn its school of magic. Same blockers as Detect Evil and Good.", "Detect Poison and Disease": "1 action (ritual) · self · concentration, up to 10 minutes · V, S, M (a yew leaf)\nYou sense poisons, poisonous or venomous creatures, and diseases within 30 ft, and learn what kind each is. Same blockers as Detect Evil and Good.", "Divine Favor": "1 bonus action · self · concentration, up to 1 minute · V, S\nYour weapon attacks deal an extra 1d4 radiant damage on a hit.", "Ensnaring Strike": "1 bonus action · self · concentration, up to 1 minute · V\nThe next time you hit with a weapon, thorny vines grab the target: Strength save (advantage if Large or bigger) or it's restrained. While restrained it takes 1d6 piercing at the start of each of its turns. It, or a creature that can reach it, can use an action to make a Strength check against your spell DC to tear free. +1d6 for each slot level above 1st.", "Heroism": "1 action · touch · concentration, up to 1 minute · V, S\nA willing creature can't be frightened and gains temporary HP equal to your spellcasting modifier at the start of each of its turns (0 for Rov at Charisma +0). One more creature for each slot level above 1st.", "Protection from Evil and Good": "1 action · touch · concentration, up to 10 minutes · V, S, M (holy water or powdered silver and iron, used up)\nAberrations, celestials, elementals, fey, fiends and undead have disadvantage on attacks against the target, and can't charm, frighten or possess it. If it's already under such an effect, it gets advantage on any new save against it.", "Purify Food and Drink": "1 action (ritual) · 10 ft · instant · V, S\nAll ordinary food and drink in a 5-ft sphere is cleansed of poison and disease.", "Searing Smite": "1 bonus action · self · concentration, up to 1 minute · V\nYour next melee weapon hit deals an extra 1d6 fire and sets the target alight. At the start of each of its turns it makes a Constitution save or takes 1d6 fire; a success, or anyone using an action to douse it, ends the spell. +1d6 initial damage for each slot level above 1st.", "Shield of Faith": "1 bonus action · 60 ft · concentration, up to 10 minutes · V, S, M (a small prayer parchment)\nA shimmering field gives one creature +2 AC.", "Speak with Animals": "1 action (ritual) · self · 10 minutes · V, S\nYou can understand and talk with beasts. Most know little beyond their surroundings and survival, but they may share what they've seen or help you.", "Thunderous Smite": "1 bonus action · self · concentration, up to 1 minute · V\nYour next melee weapon hit rings out (heard 300 ft away) and deals an extra 2d6 thunder. The target makes a Strength save or is pushed 10 ft away and knocked prone.", "Wrathful Smite": "1 bonus action · self · concentration, up to 1 minute · V\nYour next melee weapon hit deals an extra 1d6 psychic. The target makes a Wisdom save or is frightened of you until the spell ends; it can use an action to make a Wisdom check against your spell DC to steel itself.", "Aid": "1 action · 30 ft · 8 hours · V, S, M (a strip of white cloth)\nUp to three creatures each gain +5 to their maximum and current HP. +5 more for each slot level above 2nd. (Add it to the bonus max HP box.)", "Branding Smite": "1 bonus action · self · concentration, up to 1 minute · V\nYour next weapon hit deals an extra 2d6 radiant. An invisible target becomes visible, and the target sheds dim light in 5 ft and can't turn invisible while the spell lasts. +1d6 for each slot level above 2nd.", "Find Steed": "10 minutes · 30 ft · instant · V, S\nA loyal spirit steed appears: a warhorse, pony, camel, elk or mastiff (your choice), with Intelligence 6 and the type celestial, fey or fiend. You share a telepathic bond within 1 mile, and spells you cast on yourself can also affect it. If it dies or is dismissed, cast again to recall it.", "Lesser Restoration": "1 action · touch · instant · V, S\nEnd one disease, or one of these conditions: blinded, deafened, paralyzed or poisoned.", "Locate Object": "1 action · self · concentration, up to 10 minutes · V, S, M (a forked twig)\nYou sense the direction of an object you're familiar with within 1,000 ft, or the nearest of a kind of object you've seen up close. Thin lead blocks it.", "Magic Weapon": "1 bonus action · touch · concentration, up to 1 hour · V, S\nA nonmagical weapon becomes a +1 magic weapon (bonus to attack and damage). +2 with a 4th-level slot, +3 with a 6th-level slot.", "Misty Step": "1 bonus action · self · instant · V\nWreathed in silver mist, you teleport up to 30 ft to an unoccupied space you can see.", "Moonbeam": "1 action · 120 ft · concentration, up to 1 minute · V, S, M (a moonseed leaf)\nA 5-ft-radius, 40-ft-high column of pale light. A creature entering it for the first time on a turn, or starting its turn there, makes a Constitution save: 2d10 radiant on a fail, half on a success. Shapechangers save with disadvantage and are forced back to their true form. Use an action to move the beam up to 60 ft. +1d10 for each slot level above 2nd.", "Protection from Poison": "1 action · touch · 1 hour · V, S\nNeutralize one poison affecting the creature. For the duration it has advantage on saves against being poisoned and resistance to poison damage.", "Zone of Truth": "1 action · 60 ft · 10 minutes · V, S\nA 15-ft-radius sphere. A creature entering it or starting its turn there makes a Charisma save or can't knowingly lie while inside. You know who passed and who failed. Affected creatures can still dodge questions or stay silent.", "Magic Missile": "1 action · 120 ft · instant · V, S\nThree glowing darts that always hit, each dealing 1d4 + 1 force. Aim them at one creature or split them. One more dart for each slot level above 1st. (Rov: once per day.)", "Beacon of Hope": "1 action · 30 ft · concentration, up to 1 minute · V, S\nAny number of creatures in range gain advantage on Wisdom saves and death saving throws, and whenever they're healed they regain the maximum possible HP. (Rov: once per day.)"};
 const SPELL_SUMMARY = {"Sacred Flame": "1 action · 60 ft · instant\nA creature you can see makes a DEX save (DC {dc}) or takes 2d8 radiant.\n- Pick a creature you can see within 60 ft.\n- It makes a Dexterity save against DC {dc}; cover doesn't help it.\n- On a fail it takes 2d8 radiant damage (1d8 at levels 1–4, 3d8 from 11th, 4d8 from 17th).\nNeeds: V, S", "Spare the Dying": "1 action · touch · instant\nTouch a living creature at 0 HP: it becomes stable.\n- Touch a creature that is at 0 hit points.\n- It stops making death saves and is stable.\n- Does nothing to undead or constructs.\nNeeds: V, S", "Druidcraft": "1 action · 30 ft · instant\nA small touch of nature magic: weather, blooms, scents, or a little flame.\n- Predict the weather here for the next 24 hours, or\n- make a flower bloom, a seed pod open or a leaf bud open, or\n- create a harmless sensory effect: falling leaves, a breeze, an animal sound, a faint smell, or\n- light or put out a candle, torch or small campfire.\nNeeds: V, S", "Bless": "1 action · 30 ft · 1 minute · concentration\nUp to 3 allies add +1d4 to attack rolls and saving throws.\n- Pick up to 3 creatures within 30 ft (Rov can include himself).\n- Until it ends, each of them rolls an extra d4 and adds it to every attack roll and saving throw.\nNeeds: V, S, M (a sprinkle of holy water)\nCast higher: +1 creature for each slot level above 1st (2nd level: 4 creatures).", "Ceremony": "1 hour · touch · ritual\nPerform one holy rite on a creature or object.\n- Atonement: a willing creature makes an Insight check (DC 20) to restore its alignment.\n- Bless Water: a vial of water becomes holy water.\n- Coming of Age: a young adult adds +1d4 to one ability check in the next 24 hours.\n- Dedication: someone joining your faith adds +1d4 to one saving throw in the next 24 hours.\n- Funeral Rite: a corpse can't become undead for 7 days.\n- Wedding: the couple gain +2 AC while within 30 ft of each other, for 7 days.\nNeeds: V, S, M (25 gp of powdered silver, used up)", "Command": "1 action · 60 ft · 1 round\nOne word: the target makes a WIS save (DC {dc}) or obeys on its next turn.\n- Speak a one-word command to a creature you can see, e.g. Approach, Drop, Flee, Grovel, Halt.\n- It makes a Wisdom save against DC {dc}; on a fail it follows the command on its next turn.\n- No effect on undead, on a creature that doesn't understand you, or if the order would directly harm it.\nNeeds: V\nCast higher: +1 creature for each slot level above 1st (they must be within 30 ft of each other).", "Compelled Duel": "1 bonus action · 30 ft · 1 minute · concentration\nForce one enemy to fight you: WIS save (DC {dc}) or it focuses on Rov.\n- Target a creature you can see; it makes a Wisdom save against DC {dc}.\n- On a fail it has disadvantage on attacks against anyone but Rov.\n- It must make the save again to move more than 30 ft away from Rov.\n- It ends if Rov attacks or casts on someone else, an ally harms the target, or Rov ends a turn more than 30 ft away.\nNeeds: V", "Cure Wounds": "1 action · touch · instant\nTouch a creature: it heals 1d8 {mod} HP.\n- Touch a living creature (not undead or a construct).\n- It regains 1d8 hit points plus Rov's Charisma ({mod}).\nNeeds: V, S\nCast higher: +1d8 for each slot level above 1st (2nd level: 2d8 {mod}).", "Detect Evil and Good": "1 action · self · 10 minutes · concentration\nSense aberrations, celestials, elementals, fey, fiends and undead within 30 ft.\n- For the duration you know if one of those creature types is within 30 ft, and where it is.\n- You also sense places or objects within 30 ft that are consecrated or desecrated.\n- Blocked by 1 ft of stone, 1 inch of metal, thin lead, or 3 ft of wood or earth.\nNeeds: V, S", "Detect Magic": "1 action · self · 10 minutes · concentration · ritual\nSense magic within 30 ft and see its aura.\n- For the duration you sense whether magic is within 30 ft.\n- Use your action to see a faint aura around a magical creature or object you can see, and learn its school of magic.\n- Same blockers as Detect Evil and Good.\nNeeds: V, S", "Detect Poison and Disease": "1 action · self · 10 minutes · concentration · ritual\nSense poisons, poisonous creatures and diseases within 30 ft.\n- You sense the presence and location of each one within 30 ft.\n- You also learn what kind of poison, creature or disease it is.\n- Same blockers as Detect Evil and Good.\nNeeds: V, S, M (a yew leaf)", "Divine Favor": "1 bonus action · self · 1 minute · concentration\nYour weapon hits deal an extra 1d4 radiant.\n- Until it ends, every weapon attack that hits deals +1d4 radiant damage.\nNeeds: V, S", "Ensnaring Strike": "1 bonus action · self · 1 minute · concentration\nNext weapon hit: vines grab the target (STR save DC {dc}) and deal 1d6 each turn.\n- Cast it as a bonus action, then hit with a weapon attack.\n- The target makes a Strength save against DC {dc} (advantage if it's Large or bigger). On a fail it's restrained.\n- While restrained it takes 1d6 piercing at the start of each of its turns.\n- It, or a creature next to it, can use an action to make a Strength check against DC {dc} to tear free.\nNeeds: V\nCast higher: +1d6 damage per turn for each slot level above 1st (2nd level: 2d6).", "Heroism": "1 action · touch · 1 minute · concentration\nA willing creature is fearless and gains {mod} temp HP each turn.\n- Touch a willing creature: it can't be frightened while the spell lasts.\n- At the start of each of its turns it gains temporary HP equal to Rov's Charisma ({mod}).\n- When the spell ends, those temporary HP are lost.\nNeeds: V, S\nCast higher: +1 creature for each slot level above 1st.", "Protection from Evil and Good": "1 action · touch · 10 minutes · concentration\nA creature is protected from aberrations, celestials, elementals, fey, fiends and undead.\n- Those creature types have disadvantage on attack rolls against the target.\n- They can't charm, frighten or possess it.\n- If it's already charmed, frightened or possessed by one, it has advantage on any new save against that effect.\nNeeds: V, S, M (holy water or powdered silver and iron, used up)", "Purify Food and Drink": "1 action · 10 ft · instant · ritual\nClean all ordinary food and drink in a 5-ft sphere of poison and disease.\n- Pick a point within 10 ft; everything nonmagical to eat or drink within 5 ft of it is made safe.\nNeeds: V, S", "Searing Smite": "1 bonus action · self · 1 minute · concentration\nNext melee hit: +1d6 fire and the target catches fire (CON save DC {dc} each turn).\n- Cast it as a bonus action, then hit with a melee weapon attack.\n- The hit deals an extra 1d6 fire damage and sets the target ablaze.\n- At the start of each of its turns it makes a Constitution save against DC {dc}: on a fail it takes 1d6 fire; on a success the spell ends.\n- The target or a creature next to it can use an action to put the flames out.\nNeeds: V\nCast higher: +1d6 to the first hit for each slot level above 1st.", "Shield of Faith": "1 bonus action · 60 ft · 10 minutes · concentration\nOne creature gets +2 AC.\n- Pick a creature within 60 ft; a shimmering field gives it +2 to Armor Class.\nNeeds: V, S, M (a small parchment with holy text)", "Speak with Animals": "1 action · self · 10 minutes · ritual\nTalk with beasts and understand them.\n- For the duration you can understand and speak with beasts.\n- Most know little beyond their surroundings and survival, but they may tell you what they've seen or do a small favour.\nNeeds: V, S", "Thunderous Smite": "1 bonus action · self · 1 minute · concentration\nNext melee hit: +2d6 thunder; STR save (DC {dc}) or pushed 10 ft and knocked prone.\n- Cast it as a bonus action, then hit with a melee weapon attack.\n- The hit rings out (heard 300 ft away) and deals an extra 2d6 thunder damage.\n- The target makes a Strength save against DC {dc}: on a fail it's pushed 10 ft away and knocked prone.\nNeeds: V", "Wrathful Smite": "1 bonus action · self · 1 minute · concentration\nNext melee hit: +1d6 psychic; WIS save (DC {dc}) or frightened of Rov.\n- Cast it as a bonus action, then hit with a melee weapon attack.\n- The hit deals an extra 1d6 psychic damage.\n- The target makes a Wisdom save against DC {dc}: on a fail it's frightened of Rov until the spell ends.\n- It can use an action to make a Wisdom check against DC {dc} to steel itself and end the effect.\nNeeds: V", "Aid": "1 action · 30 ft · 8 hours\nUp to 3 creatures get +5 max HP and +5 current HP.\n- Pick up to 3 creatures within 30 ft (Rov can include himself).\n- Each one's maximum HP and current HP go up by 5 for 8 hours.\n- For Rov: add it to the bonus max HP box.\nNeeds: V, S, M (a strip of white cloth)\nCast higher: +5 more HP for each slot level above 2nd.", "Branding Smite": "1 bonus action · self · 1 minute · concentration\nNext weapon hit: +2d6 radiant and the target glows and can't turn invisible.\n- Cast it as a bonus action, then hit with a weapon attack.\n- The hit deals an extra 2d6 radiant damage.\n- An invisible target becomes visible; it sheds dim light in 5 ft and can't turn invisible until the spell ends.\nNeeds: V\nCast higher: +1d6 for each slot level above 2nd.", "Find Steed": "10 minutes · 30 ft · instant\nSummon a loyal spirit steed.\n- A warhorse, pony, camel, elk or mastiff appears (your choice), with Intelligence 6; it's a celestial, fey or fiend.\n- It obeys you and you share a telepathic link within 1 mile.\n- Spells you cast on yourself can also affect it while it's within 5 ft.\n- If it dies or you dismiss it, cast the spell again to bring it back.\nNeeds: V, S", "Lesser Restoration": "1 action · touch · instant\nEnd one disease or one condition: blinded, deafened, paralyzed or poisoned.\n- Touch a creature and end one disease, or one of those conditions, affecting it.\nNeeds: V, S", "Locate Object": "1 action · self · 10 minutes · concentration\nSense the direction of an object within 1,000 ft.\n- Name an object you know well, or the nearest of a kind of object you've seen up close.\n- While it's within 1,000 ft you know which direction it is in.\n- A thin sheet of lead blocks the spell.\nNeeds: V, S, M (a forked twig)", "Magic Weapon": "1 bonus action · touch · 1 hour · concentration\nA nonmagical weapon becomes +1 to attack and damage.\n- Touch a weapon that isn't magical; it counts as a +1 magic weapon until the spell ends.\nNeeds: V, S\nCast higher: +2 with a 4th-level slot, +3 with a 6th-level slot.", "Misty Step": "1 bonus action · self · instant\nTeleport up to 30 ft to a spot you can see.\n- Wrapped in silver mist, you vanish and appear in an unoccupied space within 30 ft that you can see.\nNeeds: V", "Moonbeam": "1 action · 120 ft · 1 minute · concentration\nA column of moonlight: CON save (DC {dc}) or 2d10 radiant, half on a success.\n- A 5-ft-radius, 40-ft-high cylinder of pale light appears within 120 ft.\n- A creature entering it for the first time on a turn, or starting its turn there, makes a Constitution save against DC {dc}.\n- Fail: 2d10 radiant damage; success: half.\n- Shapechangers save with disadvantage and are forced into their true form.\n- On later turns, use your action to move the beam up to 60 ft.\nNeeds: V, S, M (a moonseed leaf)\nCast higher: +1d10 for each slot level above 2nd.", "Protection from Poison": "1 action · touch · 1 hour\nCure one poison and guard against more.\n- Touch a creature and neutralize one poison affecting it.\n- For an hour it has advantage on saves against being poisoned and resistance to poison damage.\nNeeds: V, S", "Zone of Truth": "1 action · 60 ft · 10 minutes\nIn a 15-ft sphere, creatures make a CHA save (DC {dc}) or can't lie.\n- Pick a point within 60 ft; the zone is a 15-ft-radius sphere around it.\n- A creature entering it or starting its turn there makes a Charisma save against DC {dc}; on a fail it can't knowingly lie while inside.\n- You know who passed and who failed.\n- Affected creatures can still dodge questions or stay silent.\nNeeds: V, S", "Magic Missile": "1 action · 120 ft · instant · 1/day\nThree darts that always hit, 1d4 + 1 force each.\n- Choose one or more creatures you can see within 120 ft.\n- Fire three glowing darts at them in any split; each hits automatically for 1d4 + 1 force damage.\nNeeds: V, S\nCast higher: +1 dart for each slot level above 1st (Rov casts it once a day without a slot).", "Beacon of Hope": "1 action · 30 ft · 1 minute · concentration · 1/day\nAllies get advantage on WIS and death saves, and healing on them is maxed.\n- Choose any number of creatures within 30 ft.\n- They have advantage on Wisdom saves and death saving throws.\n- Whenever they regain hit points, they regain the maximum possible amount.\nNeeds: V, S"};
@@ -763,6 +859,7 @@ function spellDC(){return 8+S.prof+md(S.abil.cha.s)}
 function prepLimit(){return Math.max(1,md(S.abil.cha.s)+Math.floor(level()/2))}
 function prepCount(){return S.spells.filter(x=>x.prep&&!x.always&&!/cantrip/i.test(x.lvl)).length}
 function auraBonus(){return Math.max(1,md(S.abil.cha.s))}
+function sacredDice(){const lv=level();return lv>=17?4:lv>=11?3:lv>=5?2:1}
 const LVORDER=["cantrip","1st","2nd","3rd","4th","5th","6th","7th","8th","9th"];
 function lvlKey(l){const i=LVORDER.indexOf(String(l||"").trim().toLowerCase());return i<0?99:i}
 function lvlNum(l){if(/cantrip/i.test(l))return 0;const n=parseInt(l);return isNaN(n)?1:n}
@@ -836,7 +933,7 @@ function tabCombat(){
   const ready=[...S.spells.map((x,i)=>["spells",i,x]).filter(([,,x])=>(x.prep||x.always)&&lvlNum(x.lvl)>0),
                ...S.extraSpells.map((x,i)=>["extraSpells",i,x]).filter(([,,x])=>!x.always&&(Number(x.uses)||0)>0)];
   const atkView=S.attacks.map((a,i)=>`<div class="atk"><div class="n">${esc(a.name)||"<i>Unnamed</i>"}</div>
-      <div class="btns">${a.smite?`<button class="gold" data-do="smite">✦ Smite</button>`:""}</div>
+      <div class="btns">${a.smite?`<button class="gold" data-do="smite">✦ Smite</button>`:""}${/sacred flame/i.test(a.name||"")?`<button class="gold" data-do="flame">🔥 Cast</button>`:""}</div>
       <div class="d"><b>${esc(a.hit)}</b>${a.dmg?" · "+esc(a.dmg):""}${a.range?" · "+esc(a.range):""}${a.note?" · "+esc(a.note):""}</div></div>`).join("");
   const atkEdit=S.attacks.map((a,i)=>`<div class="atkEd">
       <span class="a-name">${inp(`attacks.${i}.name`,"text",'placeholder="Name"')}</span>
@@ -887,7 +984,7 @@ function tabSpells(){
   ${panel("Paladin spells",`
     <div class="note">Prepared today: <b class="${cnt>lim?"over":""}">${cnt} of ${lim}</b>. Always-prepared spells don't count.</div>
     <div><button class="gold" data-do="prepDlg">Choose prepared spells</button></div>
-    ${spellGroups(S.spells,(x,i)=>{const ready=(x.prep||x.always)&&lvlNum(x.lvl)>0;return `<div class="spell${x.always?" always":""}">
+    ${spellGroups(S.spells,(x,i)=>{const ready=x.prep||x.always;return `<div class="spell${x.always?" always":""}">
       <input type="checkbox" data-k="spells.${i}.prep" ${x.prep||x.always?"checked":""} ${x.always?"disabled":""} aria-label="Prepared">
       ${inp(`spells.${i}.name`)}
       <button class="readbtn${openSpell.has("spells."+i)?" open":""}" data-read="spells.${i}" aria-label="Read ${esc(x.name)}">${openSpell.has("spells."+i)?"Close":x.desc?"Read":"Add"}</button>
@@ -956,13 +1053,29 @@ function tabGear(){
   ${panel("Magic items",ta("magic",6))}`;
 }
 
+function tabPet(){const p=S.pet,cur=Number(p.hpCur)||0,mx=Number(p.hpMax)||0;
+  return panel(esc(p.name||"Companion"),`<div class="pet">
+    <div class="petName">${inp("pet.name","text",'aria-label="Companion name"')}</div>
+    ${inp("pet.type","text",'placeholder="Size, type, alignment" aria-label="Size, type, alignment"')}
+    <div class="petHp"><span class="hp">${cur}<small> / ${mx} HP</small></span><span class="grow"></span>
+      <input id="petAmt" type="number" min="0" inputmode="numeric" placeholder="Amount" aria-label="HP amount"><button class="red mini" data-pethp="dmg">Damage</button><button class="gold mini" data-pethp="heal">Heal</button></div>
+    <div class="grid2">${fld("Armor Class","pet.ac")}${fld("Current HP","pet.hpCur","number",'min="0"')}${fld("Max HP","pet.hpMax","number",'min="0"')}${fld("Hit dice","pet.hpDice")}${fld("Speed","pet.speed")}${fld("Proficiency","pet.prof")}</div>
+    <div class="petAb">${Object.keys(ABN).map(a=>`<div><span>${a.toUpperCase()}</span><b>${sg(md(p.abil[a]))}</b>${inp("pet.abil."+a,"number",'inputmode="numeric" min="1" max="30" aria-label="'+ABN[a]+' score"')}</div>`).join("")}</div>
+    <div class="grid2">${fld("Senses","pet.senses")}${fld("Languages","pet.langs")}${fld("Challenge","pet.cr")}</div>
+    <div class="sub2">Traits & actions</div>
+    <div class="feats">${p.traits.map((f,i)=>`<div class="feat"><div class="row">${inp(`pet.traits.${i}.name`,"text",'placeholder="Name"')}<button class="x" data-delpet="${i}" aria-label="Remove trait">×</button></div>${ta(`pet.traits.${i}.text`,4)}</div>`).join("")}</div>
+    <div><button class="mini" data-addpet="1">+ Add trait or action</button></div>
+    <div class="note">Every field can be changed, so you can add her buffs. A long rest heals her to full.</div></div>`,"wide")}
+
 function tabRP(){
   return `
   ${panel("Personality",`<div class="f"><label for="i_traits">Traits</label>${ta("traits",3)}</div><div class="f"><label for="i_ideals">Ideals</label>${ta("ideals",2)}</div>
     <div class="f"><label for="i_bonds">Bonds</label>${ta("bonds",2)}</div><div class="f"><label for="i_flaws">Flaws</label>${ta("flaws",2)}</div>`)}
   ${panel("Appearance",`<div class="meta">${["gender","age","height","weight","eyes","skin","hair"].map(k=>fld(k[0].toUpperCase()+k.slice(1),"look."+k)).join("")}</div>`)}
-  ${panel("Allies & organizations",`${S.allies.map((a,i)=>`<div class="allyRow">${inp(`allies.${i}.name`)}${inp(`allies.${i}.rank`)}<button class="x" data-del="allies.${i}" aria-label="Remove">×</button></div>`).join("")}
-    <div><button class="mini" data-add="allies">+ Add</button></div>`)}
+  ${panel("Allies & organizations",`${S.allies.map((a,i)=>`<div class="ally"><div class="allyRow">${inp(`allies.${i}.name`,"text",'placeholder="Name" aria-label="Guild or ally"')}${inp(`allies.${i}.rank`,"text",'placeholder="Rank" aria-label="Rank"')}<button class="x" data-del="allies.${i}" aria-label="Remove">×</button></div>${guildBen(a)}</div>`).join("")}
+    <div><button class="mini" data-add="allies">+ Add</button></div>
+    <div class="note">Guild benefits come from <i>The Guilds of Azur</i>. They update when you change the rank number.</div>`)}
+  ${tabPet()}
   ${panel("Companions",ta("companions",4))}
   ${panel("Bond points",`${S.bondPts.map((b,i)=>`<div class="bond">
       <div class="row">${inp(`bondPts.${i}.name`,"text",'placeholder="Name"')}<span class="bpval" aria-label="Bond points">${Number(b.points)||0}</span><button class="x" data-del="bondPts.${i}" aria-label="Remove bond">×</button></div>
@@ -1011,6 +1124,7 @@ function header(){
   const max=hpMax(),cur=hpCur(),tmp=Number(S.hpTemp)||0;
   const pct=Math.max(0,Math.min(100,cur/(max||1)*100)),tp=Math.min(100-pct,tmp/(max||1)*100);
   $("#brand").textContent=S.name||"Borvo Rov";
+  const pim=$("#portraitImg"),want=S.portrait||"icon-512.png";if(pim.getAttribute("src")!==want)pim.setAttribute("src",want);
   $("#acTop").textContent=acTotal();
   $("#miniHpBar").style.width=pct+"%";$("#miniTmp").style.left=pct+"%";$("#miniTmp").style.width=tp+"%";
   $("#miniHpTxt").textContent=`${cur} / ${max}`+(tmp?`  +${tmp}`:"");
@@ -1051,6 +1165,12 @@ function loopFx(){fc.clearRect(0,0,W,H);parts=parts.filter(p=>p.life>0);
     if(p.kind==="purge"){p.vy-=.05;p.r*=.985;const k=1-a;const g=fc.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);
       g.addColorStop(0,`rgba(255,${Math.round(240-20*k)},${Math.round(200-80*k)},${a})`);g.addColorStop(1,"rgba(255,220,140,0)");fc.fillStyle=g;fc.beginPath();fc.arc(p.x,p.y,p.r,0,7);fc.fill();continue}
     if(p.kind==="wspark"){p.vx*=.955;p.vy*=.955;const col=`rgba(${220+Math.random()*35|0},${235+Math.random()*20|0},255,${a})`;fc.fillStyle=col;fc.shadowColor="rgba(180,215,255,1)";fc.shadowBlur=12;fc.beginPath();fc.arc(p.x,p.y,p.r*1.2,0,7);fc.fill();fc.shadowBlur=0;continue}
+    // v13: tongues of golden fire (additive), and pale motes of moonlight
+    if(p.kind==="fire"){p.vy*=.985;p.vx=p.vx*.97+(W/2-p.x)*.0009;p.r*=.988;const k=1-a;
+      const col=k<.22?"255,250,228":k<.48?"255,214,105":k<.75?"255,148,42":"190,58,14";
+      fc.globalCompositeOperation="lighter";const g=fc.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(${col},${Math.min(1,a*.85)})`);g.addColorStop(.55,`rgba(${col},${a*.35})`);g.addColorStop(1,`rgba(${col},0)`);
+      fc.fillStyle=g;fc.beginPath();fc.arc(p.x,p.y,p.r,0,7);fc.fill();fc.globalCompositeOperation="source-over";continue}
+    if(p.kind==="moonmote"){p.x+=Math.sin(p.life*9+p.rot)*.5;fc.fillStyle=`rgba(232,242,255,${Math.min(1,a*1.2)})`;fc.shadowColor="rgba(170,205,255,1)";fc.shadowBlur=12;fc.beginPath();fc.arc(p.x,p.y,p.r,0,7);fc.fill();fc.shadowBlur=0;continue}
     if(p.kind==="ember"||p.kind==="petal")p.vy+=.06;else if(p.kind==="gpetal"){p.vx*=.97;p.vy=p.vy*.97+.05}else if(p.kind==="spark"){p.vx*=.96;p.vy*=.96}
     if(p.kind==="petal"||p.kind==="gpetal"){drawPetal(fc,p,a,p.kind==="gpetal");continue}
     const col=p.kind==="ember"?`rgba(255,${120+Math.random()*80|0},40,${a})`:`rgba(255,${215+Math.random()*30|0},140,${a})`;
@@ -1110,6 +1230,35 @@ function holySmite(dice){
   // finished: clear "go" together with "holy", otherwise switching the class back restarts the normal gold animation
   setTimeout(()=>["#goldGlow","#amara","#beam","#beamX","#lances","#dmgTxt","#ring1","#ring2","#ring3","#ovDark"].forEach(id=>$(id).classList.remove("holy","go")),4600);
 }
+
+// v13 · Sacred Flame: the ground glows and trembles, then a pillar of golden fire erupts through the screen
+function flameFx(){const dice=sacredDice(),dc=spellDC(),t=$("#spellTxt");
+  if(calm()){toast(`Sacred Flame: the target makes a DEX save (DC ${dc}) or takes ${dice}d8 radiant. Cover doesn't help it.`,5000);return}
+  t.className="fire";t.style.setProperty("--d","3.2s");t.innerHTML=`${dice}d8<small>RADIANT · DEX SAVE DC ${dc}</small>`;
+  ["#ovEmber","#pillar","#spellTxt"].forEach(id=>replay($(id),"go"));vib([25,35,25,35,25,35,25]);
+  const rumble=setInterval(()=>{for(let i=0;i<5;i++)parts.push({x:W/2+(Math.random()-.5)*W*.7,y:H+6,vx:(Math.random()-.5)*.8,vy:-(1+Math.random()*2.5),life:1,decay:.014+Math.random()*.01,r:1.5+Math.random()*2.2,kind:"ember",rot:0,vr:0})},45);
+  setTimeout(()=>{clearInterval(rumble);
+    replay($("#shell"),"quake");replay($("#ovFlash"),"go");vib([160,50,220,50,120]);
+    burst(W/2,H*.82,130,"spark");burst(W/2,H*.7,70,"ember");
+    const spread=Math.min(W*.32,240);let n=0;
+    const roar=setInterval(()=>{for(let i=0;i<10;i++)parts.push({x:W/2+(Math.random()-.5)*spread,y:H+30,vx:(Math.random()-.5)*2.4,vy:-(9+Math.random()*12),life:1,decay:.011+Math.random()*.01,r:20+Math.random()*30,kind:"fire",rot:Math.random()*6,vr:0});
+      if(++n%6===0)burst(W/2+(Math.random()-.5)*spread,H*(.3+Math.random()*.4),14,"ember");if(n>40)clearInterval(roar)},30);
+    setTimeout(()=>replay($("#shell"),"heat"),720)},720);
+  setTimeout(()=>["#ovEmber","#pillar","#spellTxt","#ovFlash"].forEach(id=>$(id).classList.remove("go")),4000);
+}
+// v13 · Moonbeam: the night falls, a thin pale line locks on from the sky, then widens until it swallows the screen
+function moonFx(slot){const dice=2+Math.max(0,(Number(slot)||2)-2),dc=spellDC(),t=$("#spellTxt");
+  if(calm()){toast(`Moonbeam: CON save (DC ${dc}) or ${dice}d10 radiant, half on a success.`,5000);return}
+  t.className="moon";t.style.setProperty("--d","3.8s");t.innerHTML=`${dice}d10<small>RADIANT · CON SAVE DC ${dc}</small>`;
+  ["#ovNight","#moonBeam","#ovMoonW","#moonBase","#spellTxt"].forEach(id=>replay($(id),"go"));
+  setTimeout(()=>vib([12,70,12,70,12]),600);
+  setTimeout(()=>{vib([60,30,200]);burst(W/2,H*.96,50,"wspark");
+    let n=0;const motes=setInterval(()=>{for(let i=0;i<5;i++)parts.push({x:W/2+(Math.random()-.5)*W,y:H*(.55+Math.random()*.5),vx:(Math.random()-.5)*.3,vy:-(.7+Math.random()*1.6),life:1,decay:.008+Math.random()*.008,r:1.4+Math.random()*2.4,kind:"moonmote",rot:Math.random()*6,vr:0});if(++n>40)clearInterval(motes)},45)},1200);
+  setTimeout(()=>{replay($("#shell"),"slam");burst(W/2,H*.96,80,"wspark")},1750);
+  setTimeout(()=>["#ovNight","#moonBeam","#ovMoonW","#moonBase","#spellTxt"].forEach(id=>$(id).classList.remove("go")),4000);
+}
+function spellFx(sp,slot){const n=String(sp&&sp.name||"");if(/sacred flame/i.test(n))flameFx();else if(/moonbeam/i.test(n))moonFx(slot)}
+
 const NS="http://www.w3.org/2000/svg";
 function svgEl(t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e}
 function roseSvg(cx,cy,r){const g=svgEl("g",{class:"rose"});
@@ -1201,6 +1350,9 @@ function castDlg(key){const [kind,i]=key.split(".");const sp=S[kind][+i];if(!sp)
   if(kind==="extraSpells"){const left=(Number(sp.uses)||0)-(Number(sp.used)||0);
     openDlg(`<h3>${esc(sp.name)}</h3>${desc}${warn}<div class="dmg">Uses today: <b>${left}</b> of ${Number(sp.uses)||0}. This doesn't use a spell slot.</div>
       <div class="dlgBtns"><button data-do="close">Cancel</button><button class="gold" data-do="castGo" data-key="${key}" ${left>0?"":"disabled"}>✦ Cast</button></div>`);return}
+  if(lvlNum(sp.lvl)===0){
+    openDlg(`<h3>${esc(sp.name)}</h3>${desc}${warn}<div class="dmg">A cantrip: it doesn't use a spell slot.</div>
+      <div class="dlgBtns"><button data-do="close">Cancel</button><button class="gold" data-do="castGo" data-key="${key}">✦ Cast</button></div>`);return}
   const base=Math.max(1,lvlNum(sp.lvl)),j=firstSlot(base);
   if(j<0){toast(`No ${ORD(base)}-level or higher slots left.`);return}
   dlgState={slot:j,key};const up=upcastLine(sp.desc);
@@ -1211,10 +1363,12 @@ function castDlg(key){const [kind,i]=key.split(".");const sp=S[kind][+i];if(!sp)
     document.querySelectorAll("[data-slot]").forEach(b=>b.onclick=()=>{dlgState.slot=+b.dataset.slot;draw()})};
   draw()}
 function castGo(key){const [kind,i]=key.split(".");const sp=S[kind][+i];if(!sp)return closeDlg();
-  let msg;
+  let msg,slot=0;
   if(kind==="extraSpells"){if((Number(sp.used)||0)>=(Number(sp.uses)||0))return closeDlg();sp.used=(Number(sp.used)||0)+1;msg=`${sp.name} cast (${(Number(sp.uses)||0)-sp.used} left today).`;closeDlg();if(isConc(sp))S.conc=sp.name;changed(true)}
-  else{const s=S.slots[dlgState.slot];if(!s||s.used>=s.max)return closeDlg();const k=s.max-s.used-1;s.used++;closeDlg();if(isConc(sp))S.conc=sp.name;changed(true);gemFlare("slots."+dlgState.slot,k);msg=`${sp.name} cast with a ${ORD(s.lvl)}-level slot.`}
-  if(isConc(sp))msg+=" Concentration started.";toast(msg)}
+  else if(lvlNum(sp.lvl)===0){closeDlg();if(isConc(sp)){S.conc=sp.name;changed(true)}msg=/sacred flame/i.test(sp.name)?"":`${sp.name} cast.`}
+  else{const s=S.slots[dlgState.slot];if(!s||s.used>=s.max)return closeDlg();const k=s.max-s.used-1;s.used++;slot=s.lvl;closeDlg();if(isConc(sp))S.conc=sp.name;changed(true);gemFlare("slots."+dlgState.slot,k);msg=`${sp.name} cast with a ${ORD(s.lvl)}-level slot.`}
+  if(isConc(sp))msg+=" Concentration started.";
+  spellFx(sp,slot);if(msg&&!(calm()&&/sacred flame|moonbeam/i.test(sp.name)))toast(msg)}
 
 let lay={t:"rov",amt:10,mode:"heal",name:""};
 function layDlg(){if((Number(S.lay.cur)||0)<1){toast("Lay on Hands is empty. A long rest refills it.");return}
@@ -1253,6 +1407,17 @@ function prepDlg(summary){
   const upd=()=>{const c=prepCount(),el=$("#prepCount");el.textContent=`Prepared: ${c} of ${lim}${c>lim?" · over your limit":""}`;el.classList.toggle("over",c>lim)};
   document.querySelectorAll("[data-prep]").forEach(b=>b.onchange=()=>{S.spells[+b.dataset.prep].prep=b.checked;upd();schedule()});upd()}
 
+// ---------- v13: portrait ----------
+function portraitDlg(){openDlg(`<h3>${esc(S.name||"Borvo Rov")}</h3><img class="pbig" src="${esc(S.portrait||"icon-512.png")}" alt="">
+  <div class="sub">Choose a photo from this phone to use as the portrait. It's saved with the sheet and included in Backups.</div>
+  <div class="dlgBtns"><button data-do="close">Close</button>${S.portrait?`<button data-do="portDef">Use the app icon</button>`:""}<button class="gold" data-do="portPick">Choose a photo</button></div>`)}
+$("#portraitFile").onchange=e=>{const f=e.target.files[0];e.target.value="";if(!f)return;
+  const url=URL.createObjectURL(f),img=new Image();
+  img.onload=()=>{const side=Math.min(img.naturalWidth,img.naturalHeight),N=320,cv=document.createElement("canvas");cv.width=cv.height=N;
+    cv.getContext("2d").drawImage(img,(img.naturalWidth-side)/2,(img.naturalHeight-side)/2,side,side,0,0,N,N);URL.revokeObjectURL(url);
+    S.portrait=cv.toDataURL("image/jpeg",.86);closeDlg();changed(true);toast("Portrait changed.")};
+  img.onerror=()=>{URL.revokeObjectURL(url);toast("That picture couldn't be opened.")};img.src=url};
+
 // =====================================================================
 // ACTIONS
 // =====================================================================
@@ -1262,8 +1427,8 @@ function longRest(){closeDlg();$("#menu").classList.remove("open");
   setTimeout(()=>{
     S.hpCur=hpMax();S.hpTemp=0;S.extraSpells.forEach(x=>x.used=0);S.bondPts.forEach(b=>b.used={});S.slots.forEach(s=>s.used=0);
     S.lay.cur=S.lay.max;S.cd.used=0;S.sense.used=0;S.deathS=0;S.deathF=0;S.hdUsed=Math.max(0,(Number(S.hdUsed)||0)-Math.max(1,Math.floor(level()/2)));
-    S.conds=[];S.conc="";S.treats.left=S.treats.max;changed(true);
-    prepDlg("☀ Dawn. HP, spell slots, Lay on Hands, Channel Divinity, Divine Sense, daily spells and perks are restored. Conditions and concentration cleared. A fresh batch of treats is baked.");
+    S.conds=[];S.conc="";S.treats.left=S.treats.max;if(S.pet)S.pet.hpCur=Number(S.pet.hpMax)||0;changed(true);
+    prepDlg(`☀ Dawn. HP, spell slots, Lay on Hands, Channel Divinity, Divine Sense, daily spells and perks are restored, and ${esc(S.pet&&S.pet.name||"Netri")} is healed. Conditions and concentration cleared. A fresh batch of treats is baked.`);
   },calm()?0:1100)}
 // ---------- short rest: Channel Divinity back, spend Hit Dice ----------
 function hdInfo(){const m=String(S.hitDice||"").match(/(\d+)\s*d\s*(\d+)/i);const total=m?+m[1]:level(),die=m?+m[2]:10;
@@ -1329,6 +1494,7 @@ document.addEventListener("click",e=>{
   if(!t)return;
   const d=t.dataset;
   if(t.id==="menuBtn"){$("#menu").classList.toggle("open");t.setAttribute("aria-expanded",$("#menu").classList.contains("open"));return}
+  if(t.id==="portrait"){portraitDlg();return}
   if(d.tab){UI.tab=d.tab;saveUI();openSpell.clear();render();scrollTo({top:0});return}
   if(d.act){const a=d.act;
     if(a==="calm"){UI.calm=!UI.calm;saveUI();header();NETRI.calm();return}
@@ -1347,6 +1513,12 @@ document.addEventListener("click",e=>{
     if(d.hpact==="heal"){cur=Math.min(max,cur+amt);S.hpCur=cur;if(was<=0&&cur>0){S.deathS=0;S.deathF=0}changed(true);fxHeal()}
     if(d.hpact==="temp"){S.hpTemp=Math.max(tmp,amt);changed(true);const [x,y]=hpPoint();burst(x,y,20,"spark")}
     return}
+  if(d.pethp){const amt=Math.max(0,Math.floor(Number(($("#petAmt")||{}).value)||0));if(!amt)return;const p=S.pet,nm=p.name||"Netri",mx=Number(p.hpMax)||0;let c=Number(p.hpCur)||0;
+    if(d.pethp==="dmg"){c=Math.max(0,c-amt);p.hpCur=c;changed(true);vib(50);toast(c?`${nm} takes ${amt} damage (${c} HP left).`:`${nm} drops to 0 HP!`,4000)}
+    else{p.hpCur=Math.min(mx,c+amt);changed(true);toast(`${nm} is healed to ${p.hpCur} HP.`);NETRI.hop()}
+    return}
+  if(d.addpet){S.pet.traits.push({name:"",text:""});changed(true);return}
+  if(d.delpet!=null){S.pet.traits.splice(+d.delpet,1);changed(true);return}
   if(d.cond){const c=d.cond;S.conds=S.conds.includes(c)?S.conds.filter(x=>x!==c):[...S.conds,c];changed(true);return}
   if(d.gem){const o=get(d.gem),k=+d.k,left=o.max-o.used;
     if(k<left){const fk=left-1;o.used++;changed(true);gemFlare(d.gem,fk)}else{o.used=Math.max(0,o.used-1);changed(true)}return}
@@ -1369,7 +1541,10 @@ document.addEventListener("click",e=>{
   if(a==="editAtk"){editAtk=!editAtk;rerender();return}
   if(a==="smite")return smiteDlg();
   if(a==="smiteGo")return smiteGo();
+  if(a==="flame")return flameFx();
   if(a==="castGo")return castGo(d.key);
+  if(a==="portPick")return $("#portraitFile").click();
+  if(a==="portDef"){S.portrait="";closeDlg();changed(true);toast("Back to the app icon.");return}
   if(a==="layDlg")return layDlg();
   if(a==="srSpend")return srSpend();
   if(a==="layGo")return layGo();
@@ -1412,6 +1587,10 @@ function merge(d){const base=JSON.parse(JSON.stringify(DEFAULT));
   if(d&&typeof d.conc!=="string")d.conc="";
   if(d&&(!d.treats||typeof d.treats!=="object"))d.treats={max:3,left:3};
   if(d&&!Array.isArray(d.log))d.log=[];
+  // v13: companion stat card and portrait
+  if(d&&(!d.pet||typeof d.pet!=="object"))delete d.pet;
+  else if(d){d.pet=Object.assign({},base.pet,d.pet);d.pet.abil=Object.assign({},base.pet.abil,d.pet.abil||{});if(!Array.isArray(d.pet.traits))d.pet.traits=[]}
+  if(d&&typeof d.portrait!=="string")d.portrait="";
   return Object.assign(base,d)}
 
 render();
@@ -1552,7 +1731,7 @@ addEventListener("pointerdown",()=>{if(flying)skip()},true);
 
 
 addEventListener("scroll",()=>{if(!flying)place()},{passive:true});
-return {place:()=>{if(!flying)place()},start:()=>{if(isCalm()){place();scheduleIdle()}else arrive()},calm:()=>{if(isCalm()){cancelAnimationFrame(raf);if(flying){flying=false;drawBlanket(null);body.classList.remove("intro");N.className="";}place()}else scheduleIdle()}};
+return {place:()=>{if(!flying)place()},hop:()=>{act("hop");if(!flying&&!isCalm()){const p=perch();feather(p.x,p.y-26,6,"mote")}},start:()=>{if(isCalm()){place();scheduleIdle()}else arrive()},calm:()=>{if(isCalm()){cancelAnimationFrame(raf);if(flying){flying=false;drawBlanket(null);body.classList.remove("intro");N.className="";}place()}else scheduleIdle()}};
 })();
 window.NETRI_READY=true;
 document.fonts.ready.then(()=>setTimeout(NETRI.start,250));
@@ -1564,6 +1743,12 @@ document.fonts.ready.then(()=>setTimeout(NETRI.start,250));
 function printSheet(){
   const L=s=>esc(s).replace(/\n/g,"<br>");
   const sk=SKILLS.map(([k,n,a])=>`<tr><td>${S.skills[k].p===2?"◆":S.skills[k].p===1?"●":"○"}</td><td>${n} <small>(${a.toUpperCase()})</small></td><td class="n">${sg(skillTotal(k,a))}</td></tr>`).join("");
+  const P=S.pet||{};const petHtml=P.name?`<h2>${esc(String(P.name).toUpperCase())}</h2><div class="box"><i>${esc(P.type)}</i><br>
+    <b>AC</b> ${esc(P.ac)} · <b>HP</b> ${esc(P.hpCur)} / ${esc(P.hpMax)}${P.hpDice?` (${esc(P.hpDice)})`:""} · <b>Speed</b> ${esc(P.speed)}<br>
+    ${Object.keys(ABN).map(a=>`<b>${a.toUpperCase()}</b> ${esc(P.abil[a])} (${sg(md(P.abil[a]))})`).join(" · ")}<br>
+    <b>Proficiency</b> ${esc(P.prof)} · <b>Senses</b> ${esc(P.senses)} · <b>Languages</b> ${esc(P.langs)} · <b>Challenge</b> ${esc(P.cr)}
+    <div class="f" style="margin-top:3pt">${(P.traits||[]).filter(t=>t.name||t.text).map(t=>`<p><b>${esc(t.name)}.</b> ${L(t.text)}</p>`).join("")}</div></div>`:"";
+  const guildCell=a=>{const g=guildOf(a.name),r=guildRank(a.rank);if(!g||r==null||r<1)return "";const n=Math.min(5,r);return `<br><small>${g.slice(0,n).map(([t,b],i)=>`${i+1} · ${esc(t)}: ${esc(b)}`).join("<br>")}</small>`};
   const html=`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${esc(S.name)} — Character Sheet</title>
 <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=EB+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -1621,7 +1806,8 @@ ${(()=>{const list=[...S.spells.filter(x=>x.prep||x.always),...S.extraSpells].fi
 <h2>SKILL TRAINING</h2><table><tr><th>NAME</th><th>TRAINING</th><th>EXPERT</th></tr>${S.training.map(t=>`<tr><td>${esc(t.name)}</td><td>${esc(t.normal)} / 90</td><td>${esc(t.expert)} / 10</td></tr>`).join("")}</table>
 <h2>PERSONALITY</h2><div class="box"><b>Traits</b><br>${L(S.traits)}</div><div class="box"><b>Ideals</b><br>${L(S.ideals)}</div><div class="box"><b>Bonds</b><br>${L(S.bonds)}</div><div class="box"><b>Flaws</b><br>${L(S.flaws)}</div></div>
 <div><h2>APPEARANCE</h2><div class="meta" style="grid-template-columns:repeat(3,1fr)">${Object.entries(S.look).map(([k,v])=>`<div><b>${k.toUpperCase()}</b>${esc(v)}</div>`).join("")}</div>
-<h2>ALLIES & ORGANIZATIONS</h2><table>${S.allies.map(a=>`<tr><td>${esc(a.name)}</td><td class="n">${esc(a.rank)}</td></tr>`).join("")}</table>
+<h2>ALLIES & ORGANIZATIONS</h2><table>${S.allies.map(a=>`<tr><td>${esc(a.name)}${guildCell(a)}</td><td class="n">${esc(a.rank)}</td></tr>`).join("")}</table>
+${petHtml}
 <h2>COMPANIONS</h2><div>${L(S.companions)}</div>
 ${S.notes?`<h2>NOTES</h2><div>${L(S.notes)}</div>`:""}</div>
 </div>
